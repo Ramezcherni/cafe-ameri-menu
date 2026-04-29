@@ -1,0 +1,76 @@
+# Fichiers générés automatiquement
+node_modules/
+dist/
+build/
+*.log
+
+# Fichiers de configuration
+.env
+.env.local
+.env.production
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Éditeurs de code
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers système
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Fichiers de cache
+.cache/
+*.cache
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+
+# Fichiers de minification
+*.min.js
+*.min.css
+
+# Fichiers de test
+coverage/
+.nyc_output/
+
+# Fichiers de documentation
+docs/_build/
+
+# Fichiers de déploiement
+.deploy/
+
+# Fichiers de logs
+logs/
+*.log
+
+# Fichiers de base de données
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de configuration serveur
+nginx.conf
+apache.conf
+
+# Fichiers de certificats
+*.pem
+*.key
+*.crt
+
+# Fichiers de compression
+*.zip
+*.tar.gz
+*.rar

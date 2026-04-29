@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Resto L'Ameri - Menu Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>☕ Café Resto L'Ameri</h1>
+                <p class="subtitle">Espace de Loisirs El Ameri, Tunisie</p>
+            </div>
+            <div class="header-info">
+                <a href="tel:+21655091567" class="call-button">
+                    📞 +216 55 091 567
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Catégories -->
+            <section class="categories">
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="tout">Tout</button>
+                    <button class="category-btn" data-category="hot-coffee">☕ Hot Coffee</button>
+                    <button class="category-btn" data-category="the">🍵 Thé</button>
+                    <button class="category-btn" data-category="milkshake">🥛 Milk-shake</button>
+                    <button class="category-btn" data-category="jus">🧃 Jus</button>
+                    <button class="category-btn" data-category="gazeuses">🥤 Boissons Gazeuses</button>
+                    <button class="category-btn" data-category="fresh">🍹 Fresh Drinks</button>
+                    <button class="category-btn" data-category="smoothies">🫐 Smoothies</button>
+                    <button class="category-btn" data-category="crepe-sucree">🥞 Crêpe Sucrée</button>
+                    <button class="category-btn" data-category="crepe-salee">🧀 Crêpe Salée</button>
+                    <button class="category-btn" data-category="pancakes">🥞 Pancakes</button>
+                    <button class="category-btn" data-category="waffles">🧇 Waffles</button>
+                    <button class="category-btn" data-category="patisserie">🍰 Pâtisserie</button>
+                    <button class="category-btn" data-category="omelettes">🍳 Omelettes</button>
+                    <button class="category-btn" data-category="fast-food">🥙 Fast Food</button>
+                    <button class="category-btn" data-category="tacos">🌮 Tacos</button>
+                    <button class="category-btn" data-category="panini">🥪 Panini Maison</button>
+                    <button class="category-btn" data-category="pizza">🍕 Pizza</button>
+                    <button class="category-btn" data-category="pasta">🍝 Pasta</button>
+                    <button class="category-btn" data-category="ojja">🍲 Ojja</button>
+                    <button class="category-btn" data-category="chicha">🪄 Chicha</button>
+                    <button class="category-btn" data-category="petit-dejeuner">🌅 Petit Déjeuner</button>
+                </div>
+            </section>
+
+            <!-- Menu Items -->
+            <section class="menu-items">
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Les items seront chargés dynamiquement via JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Café Resto L'Ameri. Espace de Loisirs El Ameri, Tunisie.</p>
+            <div class="footer-links">
+                <a href="tel:+21655091567" class="footer-call">📞 +216 55 091 567</a>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61585940390556&mibextid=wwXIfr&rdid=hAkvPouo1XQBXszM&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HuJmJKYK5%2F%3Fmibextid%3DwwXIfr" target="_blank" class="social-link facebook">
+                        <img src="images/facebook-icon.png" alt="Facebook" class="social-icon">
+                    </a>
+                    <a href="https://www.instagram.com/espace.de.loisirs.el.ameri?igsh=a3htbHZhaWxmbTR2" target="_blank" class="social-link instagram">
+                        <img src="images/instagram-icon.png" alt="Instagram" class="social-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

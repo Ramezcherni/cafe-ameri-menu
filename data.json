@@ -1,0 +1,164 @@
+{
+  "categories": [
+    {
+      "id": "entrees",
+      "name": "Entrées",
+      "items": [
+        {
+          "id": 1,
+          "name": "Salade César",
+          "price": "8.50",
+          "description": "Laitue fraîche, poulet grillé, parmesan, croûtons et sauce césar",
+          "image": "images/salade_cesar.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 2,
+          "name": "Soupe à l'oignon",
+          "price": "6.50",
+          "description": "Soupe traditionnelle française avec fromage gratiné",
+          "image": "images/soupe_oignon.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 3,
+          "name": "Bruschetta",
+          "price": "7.00",
+          "description": "Pain grillé à l'ail, tomates fraîches, basilic et huile d'olive",
+          "image": "images/bruschetta.jpg",
+          "bestSeller": true
+        }
+      ]
+    },
+    {
+      "id": "plats",
+      "name": "Plats",
+      "items": [
+        {
+          "id": 4,
+          "name": "Burger Classic",
+          "price": "12.50",
+          "description": "Boeuf 200g, fromage, laitue, tomate, oignon et sauce maison",
+          "image": "images/burger_classic.jpg",
+          "bestSeller": true
+        },
+        {
+          "id": 5,
+          "name": "Pizza Margherita",
+          "price": "11.00",
+          "description": "Sauce tomate, mozzarella fraîche, basilic et huile d'olive",
+          "image": "images/pizza_margherita.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 6,
+          "name": "Poulet BBQ",
+          "price": "14.50",
+          "description": "Poulet grillé avec sauce BBQ, frites et salade",
+          "image": "images/poulet_bbq.jpg",
+          "bestSeller": true
+        },
+        {
+          "id": 7,
+          "name": "Saumon Grillé",
+          "price": "16.00",
+          "description": "Saumon frais grillé, riz basmati et légumes de saison",
+          "image": "images/saumon_grille.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 8,
+          "name": "Steak Frites",
+          "price": "18.00",
+          "description": "Steak de boeuf 250g, frites maison et sauce béarnaise",
+          "image": "images/steak_frites.jpg",
+          "bestSeller": true
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "items": [
+        {
+          "id": 9,
+          "name": "Tiramisu",
+          "price": "6.00",
+          "description": "Dessert italien traditionnel au café et mascarpone",
+          "image": "images/tiramisu.jpg",
+          "bestSeller": true
+        },
+        {
+          "id": 10,
+          "name": "Crème Brûlée",
+          "price": "5.50",
+          "description": "Crème vanillée avec croûte de sucre caramélisé",
+          "image": "images/creme_brulee.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 11,
+          "name": "Mousse au Chocolat",
+          "price": "5.00",
+          "description": "Mousse légère au chocolat noir belge",
+          "image": "images/mousse_chocolat.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 12,
+          "name": "Salade de Fruits",
+          "price": "4.50",
+          "description": "Fruits de saison frais et juteux",
+          "image": "images/salade_fruits.jpg",
+          "bestSeller": false
+        }
+      ]
+    },
+    {
+      "id": "boissons",
+      "name": "Boissons",
+      "items": [
+        {
+          "id": 13,
+          "name": "Coca-Cola",
+          "price": "3.00",
+          "description": "Boisson gazeuse classique 33cl",
+          "image": "images/coca_cola.jpg",
+          "bestSeller": true
+        },
+        {
+          "id": 14,
+          "name": "Jus d'Orange",
+          "price": "3.50",
+          "description": "Jus d'orange frais pressé 25cl",
+          "image": "images/jus_orange.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 15,
+          "name": "Eau Minérale",
+          "price": "2.00",
+          "description": "Eau plate ou gazeuse 50cl",
+          "image": "images/eau_minerale.jpg",
+          "bestSeller": false
+        },
+        {
+          "id": 16,
+          "name": "Café",
+          "price": "2.50",
+          "description": "Café espresso ou allongé",
+          "image": "images/cafe.jpg",
+          "bestSeller": true
+        },
+        {
+          "id": 17,
+          "name": "Bière Blonde",
+          "price": "4.00",
+          "description": "Bière artisanale locale 33cl",
+          "image": "images/biere_blonde.jpg",
+          "bestSeller": false
+        }
+      ]
+    }
+  ]
+}

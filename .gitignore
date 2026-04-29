@@ -74,3 +74,9 @@ apache.conf
 *.zip
 *.tar.gz
 *.rar
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example

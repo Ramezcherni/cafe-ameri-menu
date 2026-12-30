@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Café Resto L'Ameri | La carte</title>
+    <meta name="description" content="La carte du Café Resto L'Ameri, Espace de Loisirs El Ameri, Tunisie.">
+    <meta name="theme-color" content="#13261f">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2313261f'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23c9a96a'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <svg class="sprite" aria-hidden="true">
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+        <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+        <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.8 7.2h.01"/></symbol>
+    </svg>
+
+    <header class="hero">
+        <div class="hero-frame">
+            <div class="monogram" aria-hidden="true">A</div>
+            <p class="eyebrow">Café Resto</p>
+            <h1>L’Ameri</h1>
+            <div class="ornament" aria-hidden="true"><span></span></div>
+            <p class="hero-sub">Espace de Loisirs El Ameri, Tunisie</p>
+            <a href="tel:+21655091567" class="btn-gold">
+                <svg class="icon"><use href="#i-phone"/></svg>
+                +216 55 091 567
+            </a>
+        </div>
+    </header>
+
+    <div class="nav-anchor" id="navAnchor"></div>
+    <nav class="nav" id="nav" aria-label="Catégories du menu">
+        <div class="nav-inner">
+            <button class="icon-btn nav-index" id="openIndex" type="button" aria-label="Toutes les catégories" aria-haspopup="dialog">
+                <svg class="icon"><use href="#i-grid"/></svg>
+            </button>
+            <div class="tabs" id="tabs"></div>
+            <button class="icon-btn" id="toggleSearch" type="button" aria-label="Rechercher dans le menu" aria-expanded="false" aria-controls="searchBar">
+                <svg class="icon"><use href="#i-search"/></svg>
+            </button>
+        </div>
+        <div class="search-bar" id="searchBar" hidden>
+            <div class="search-field">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <input type="search" id="searchInput" placeholder="Rechercher un plat ou une boisson" aria-label="Rechercher un plat ou une boisson" autocomplete="off" enterkeyhint="search">
+                <button class="icon-btn" id="closeSearch" type="button" aria-label="Fermer la recherche">
+                    <svg class="icon"><use href="#i-close"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="menu" id="menu">
+        <p class="menu-note" id="menuNote" aria-live="polite">Tous nos prix sont exprimés en dinars tunisiens (DT).</p>
+        <div id="sections"></div>
+        <div class="empty" id="empty" hidden>
+            <h2>Aucun résultat</h2>
+            <p>Essayez un autre mot ou parcourez toute la carte.</p>
+            <button class="btn-dark" id="resetSearch" type="button">Voir toute la carte</button>
+        </div>
+        <noscript><p class="menu-note">Activez JavaScript pour afficher la carte.</p></noscript>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-brand">L’Ameri</p>
+        <div class="ornament" aria-hidden="true"><span></span></div>
+        <p>Espace de Loisirs El Ameri, Tunisie</p>
+        <a href="tel:+21655091567" class="footer-phone">+216 55 091 567</a>
+        <div class="social">
+            <a href="https://www.facebook.com/profile.php?id=61585940390556" target="_blank" rel="noopener" aria-label="Facebook">
+                <svg class="icon"><use href="#i-facebook"/></svg>
+            </a>
+            <a href="https://www.instagram.com/espace.de.loisirs.el.ameri" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg class="icon"><use href="#i-instagram"/></svg>
+            </a>
+        </div>
+        <p class="copyright">&copy; <span id="year">2026</span> Café Resto L'Ameri</p>
+    </footer>
+
+    <button class="to-top" id="toTop" type="button" aria-label="Revenir en haut">
+        <svg class="icon"><use href="#i-up"/></svg>
+    </button>
+
+    <dialog class="sheet" id="indexSheet" aria-labelledby="indexTitle">
+        <div class="sheet-head">
+            <h2 id="indexTitle">La carte</h2>
+            <button class="icon-btn" id="closeIndex" type="button" aria-label="Fermer">
+                <svg class="icon"><use href="#i-close"/></svg>
+            </button>
+        </div>
+        <div class="sheet-body" id="indexBody"></div>
+    </dialog>
+
+    <script src="menu-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

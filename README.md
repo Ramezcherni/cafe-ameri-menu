@@ -2,18 +2,19 @@
 
 Carte du Café Resto L'Ameri (Espace de Loisirs El Ameri, Tunisie), accessible par QR code.
 
-Site en ligne : https://ramezcherni.github.io/cafe-ameri-menu/
+Site en ligne : https://ramezcherni.github.io/cafe-ameri-menu/carte/
 
 ## Fichiers
 
-- `menu-data.js` : catégories, produits et prix
-- `index.html` : structure de la page, téléphone et réseaux sociaux
-- `style.css` : couleurs et mise en page
-- `script.js` : affichage, navigation et recherche
+- `carte/menu-data.js` : catégories, produits et prix
+- `carte/index.html` : structure de la page, téléphone et réseaux sociaux
+- `carte/style.css` : couleurs et mise en page
+- `carte/script.js` : affichage, navigation et recherche
+- `index.html` : page d'accueil, sans la carte. L'ancienne adresse ne mène plus au menu.
 
 ## Modifier la carte
 
-Ouvrez `menu-data.js`. Chaque produit tient sur une ligne :
+Ouvrez `carte/menu-data.js`. Chaque produit tient sur une ligne :
 
 ```js
 { name: "Express", price: "3.000", description: "Espresso pur et intense" },
@@ -28,8 +29,8 @@ Les catégories de la navigation sont créées automatiquement.
 
 ## Couleurs
 
-Les couleurs principales se trouvent au début de `style.css`, dans le bloc `:root`.
+Les couleurs principales se trouvent au début de `carte/style.css`, dans le bloc `:root`.
 
 ## Tester et publier
 
-Ouvrez `index.html` dans un navigateur. Pour publier vos changements, envoyez-les sur la branche `main` du dépôt GitHub.
+Ouvrez `carte/index.html` dans un navigateur. Pour publier vos changements, envoyez-les sur la branche `main` du dépôt GitHub.
